@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>3b075b0e249e7c45244667908756246.jpg</filename>
+	<path>/home/adminpc/SAURER/yolov5-5.0/VOC2007/JPEGImages/3b075b0e249e7c45244667908756246.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>3072</width>
+		<height>4096</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>CottonbuckFull</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>482</xmin>
+			<ymin>1357</ymin>
+			<xmax>1835</xmax>
+			<ymax>4091</ymax>
+		</bndbox>
+	</object>
+</annotation>

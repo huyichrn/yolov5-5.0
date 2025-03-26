@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>fd4560b7da0662a17439ad8f82cd860.jpg</filename>
+	<path>/home/adminpc/SAURER/yolov5-5.0/VOC2007/JPEGImages/fd4560b7da0662a17439ad8f82cd860.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>3072</width>
+		<height>4096</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>CottonbucketEmpty</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>829</xmin>
+			<ymin>1464</ymin>
+			<xmax>2269</xmax>
+			<ymax>3697</ymax>
+		</bndbox>
+	</object>
+</annotation>
